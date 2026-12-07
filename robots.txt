@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /csc-case-study-k7m2q9.html
